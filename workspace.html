@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workspace - Universal Steganography</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="Logo">
+            <h1>Universal Steganography</h1>
+        </div>
+        <nav>
+            <button id="sign-out" class="btn">Sign Out</button>
+        </nav>
+    </header>
+
+    <main>
+        <div class="tabs">
+            <button class="tab-link active" onclick="openTab(event, 'text-stego')">Text Steganography</button>
+            <button class="tab-link" onclick="openTab(event, 'image-stego')">Image Steganography</button>
+            <button class="tab-link" onclick="openTab(event, 'audio-stego')">Audio Steganography</button>
+            <button class="tab-link" onclick="openTab(event, 'video-stego')">Video Steganography</button>
+        </div>
+
+        <div id="text-stego" class="tab-content" style="display: block;">
+            <h2>Text Steganography</h2>
+            <div class="stego-container">
+                <div class="encode-section">
+                    <h3>Encode</h3>
+                    <textarea id="text-secret-message" placeholder="Enter secret message"></textarea>
+                    <input type="password" id="text-password" placeholder="Enter password">
+                    <button id="text-encode-btn" class="btn">Encode</button>
+                    <div id="text-encoded-output"></div>
+                </div>
+                <div class="decode-section">
+                    <h3>Decode</h3>
+                    <textarea id="text-encoded-input" placeholder="Enter encoded text"></textarea>
+                    <input type="password" id="text-decode-password" placeholder="Enter password">
+                    <button id="text-decode-btn" class="btn">Decode</button>
+                    <div id="text-decoded-output"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="image-stego" class="tab-content">
+            <h2>Image Steganography</h2>
+            <div class="stego-container">
+                <div class="encode-section">
+                    <h3>Encode</h3>
+                    <input type="file" id="image-upload" accept="image/png, image/jpeg, image/bmp, image/webp">
+                    <div class="preview-area"><canvas id="image-canvas"></canvas></div>
+                    <textarea id="image-secret-message" placeholder="Enter secret message"></textarea>
+                    <input type="password" id="image-password" placeholder="Enter password">
+                    <button id="image-encode-btn" class="btn">Encode</button>
+                    <div id="image-encoded-output"></div>
+                </div>
+                <div class="decode-section">
+                    <h3>Decode</h3>
+                    <input type="file" id="image-decode-upload" accept="image/png, image/jpeg, image/bmp, image/webp">
+                    <div class="preview-area"><canvas id="image-decode-canvas"></canvas></div>
+                    <input type="password" id="image-decode-password" placeholder="Enter password">
+                    <button id="image-decode-btn" class="btn">Decode</button>
+                    <div id="image-decoded-output"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="audio-stego" class="tab-content">
+            <h2>Audio Steganography</h2>
+            <div class="stego-container">
+                <div class="encode-section">
+                    <h3>Encode</h3>
+                    <input type="file" id="audio-upload" accept="audio/mp3, audio/wav, audio/flac, audio/m4a">
+                    <div class="preview-area"><audio id="audio-preview" controls></audio></div>
+                    <textarea id="audio-secret-message" placeholder="Enter secret message"></textarea>
+                    <input type="password" id="audio-password" placeholder="Enter password">
+                    <button id="audio-encode-btn" class="btn">Encode</button>
+                    <div id="audio-encoded-output"></div>
+                </div>
+                <div class="decode-section">
+                    <h3>Decode</h3>
+                    <input type="file" id="audio-decode-upload" accept="audio/*">
+                    <input type="password" id="audio-decode-password" placeholder="Enter password">
+                    <button id="audio-decode-btn" class="btn">Decode</button>
+                    <div id="audio-decoded-output"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="video-stego" class="tab-content">
+            <h2>Video Steganography</h2>
+            <div class="stego-container">
+                <div class="encode-section">
+                    <h3>Encode</h3>
+                    <input type="file" id="video-upload" accept="video/mp4, video/webm">
+                    <div class="preview-area"><video id="video-preview" controls></video></div>
+                    <textarea id="video-secret-message" placeholder="Enter secret message"></textarea>
+                    <input type="password" id="video-password" placeholder="Enter password">
+                    <button id="video-encode-btn" class="btn">Encode</button>
+                    <div id="video-encoded-output"></div>
+                </div>
+                <div class="decode-section">
+                    <h3>Decode</h3>
+                    <input type="file" id="video-decode-upload" accept="video/*">
+                    <input type="password" id="video-decode-password" placeholder="Enter password">
+                    <button id="video-decode-btn" class="btn">Decode</button>
+                    <div id="video-decoded-output"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Deep With Darby</p>
+    </footer>
+
+    <script src="js/workspace.js"></script>
+    <script src="js/crypto.js"></script>
+    <script src="js/text-steganography.js"></script>
+    <script src="js/image-steganography.js"></script>
+    <script src="js/audio-steganography.js"></script>
+    <script src="js/video-steganography.js"></script>
+</body>
+</html>

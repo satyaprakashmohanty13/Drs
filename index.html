@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Steganography</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="Logo">
+            <h1>Universal Steganography</h1>
+        </div>
+        <nav>
+            <a href="about.html" class="btn">About Us</a>
+            <a href="contact.html" class="btn">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="logo.png" alt="Logo" class="hero-logo">
+            <p>A universal steganography tool built for privacy and education, using only client-side HTML/CSS/JS with Firebase login.</p>
+            <button id="get-started" class="btn btn-large">Get Started</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Deep With Darby</p>
+    </footer>
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Login / Sign Up</h2>
+            <button id="google-signin" class="btn">Sign in with Google</button>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth.js"></script>
+    <script src="js/firebase-auth.js"></script>
+</body>
+</html>
